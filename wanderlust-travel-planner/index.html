@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Premium Travel Planner</title>
+    <meta name="description" content="Plan your perfect luxury getaway with AI-powered recommendations and real-time travel insights.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Wanderlust</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#itinerary">My Trips</a></li>
+            </ul>
+        </nav>
+        <button class="btn-primary">Sign In</button>
+    </header>
+
+    <section class="hero" id="hero">
+        <h1 class="animate-up">Your Next Chapter Awaits</h1>
+        <p class="animate-up" style="animation-delay: 0.2s">Experience travel redesigned. Get personalized itineraries, real-time news, and curated recommendations for the world's most stunning destinations.</p>
+        
+        <div class="search-container animate-up" style="animation-delay: 0.4s">
+            <input type="text" id="destinationInput" placeholder="Where do you want to go? (e.g. Kyoto, Bali, Santorini)">
+            <button id="searchBtn">Plan My Trip</button>
+        </div>
+    </section>
+
+    <section class="container section" id="explore">
+        <div class="section-title animate-up">
+            <h2>Recommended for You</h2>
+            <p>Handpicked destinations based on current travel trends and luxury standards.</p>
+        </div>
+
+        <div class="grid" id="recommendationsGrid">
+            <!-- Cards will be injected by JS -->
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Curating experiences...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Side Panel for Details -->
+    <aside class="details-panel" id="detailsPanel">
+        <button class="close-btn" id="closePanel">&times;</button>
+        <div id="panelHeader">
+            <h2 id="panelTitle">Destination Name</h2>
+            <p id="panelSubtitle" style="color: var(--primary); margin-bottom: 2rem;">Country</p>
+        </div>
+
+        <div class="tab-nav">
+            <div class="tab-link active" data-tab="itinerary">Itinerary</div>
+            <div class="tab-link" data-tab="news">Latest News</div>
+            <div class="tab-link" data-tab="guidelines">Guidelines</div>
+        </div>
+
+        <div id="itineraryTab" class="tab-content active">
+            <div id="itineraryContent"></div>
+        </div>
+
+        <div id="newsTab" class="tab-content">
+            <div id="newsContent"></div>
+        </div>
+
+        <div id="guidelinesTab" class="tab-content">
+            <div id="guidelinesContent"></div>
+        </div>
+    </aside>
+
+    <footer style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
+        <p>&copy; 2026 Wanderlust Travel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
